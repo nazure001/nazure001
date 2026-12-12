@@ -1,28 +1,19 @@
-# Welcome to nazure001's Coding Learning Journey Repository!
+# Hi, I'm Purwa Umbara 👋
 
-## Introduction
-Hello there! Welcome to my GitHub repository where I document my journey of learning coding languages such as CSS, HTML, XML, Python, and more. Even though I'm still a beginner and don't have a project yet, I'm eager to learn and improve my skills in coding.
+Education technology builder at **SMPN 2 Karangtengah**, Indonesia. I build web applications for learning, school administration, and Sundanese culture.
 
-## About Me
-I'm a passionate learner who is enthusiastic about delving into the world of coding. While I'm still at the beginning of my journey, I'm excited to explore various programming languages and understand how they work together to create amazing projects.
+## Featured projects
 
-## Goals
-- Learn the fundamentals of CSS, HTML, XML, Python, and related technologies.
-- Gain hands-on experience by practicing coding exercises and challenges.
-- Eventually, start working on small projects to apply what I've learned and showcase my skills.
+- **[Mutu Pendidikan](https://github.com/nazure001/mutu-pendidikan)** — Evaluation dashboard for education quality and learning indicators at SMP Negeri 2 Karangtengah. [Live demo](https://nazure001.github.io/mutu-pendidikan/)
+- **[Pupuh](https://github.com/nazure001/pupuh)** — Interactive web app for learning Sundanese pupuh poetry. [Live demo](https://pupuh.vercel.app)
+- **[Science2](https://github.com/nazure001/science2)** — Virtual science lab simulations for Grade 8, Semester 2. [Live demo](https://science2.vercel.app)
+- **[SLiMS OPAC](https://github.com/nazure001/slims_smpn2kt)** — Library catalog interface for SMPN 2 Karangtengah.
+- **[Pupuh Analyzer](https://github.com/nazure001/pupuh-analyzer-app)** — Tool for analyzing Sundanese pupuh structure. [Live demo](https://pupuh-analyzer-app.vercel.app)
 
-## How You Can Help
-If you're an experienced coder or have tips and resources to share, feel free to reach out to me! I'd greatly appreciate any advice, guidance, or collaboration opportunities. Let's learn and grow together in this coding journey.
+## Tech stack
 
-## Connect with Me
-- GitHub: [nazure001](https://github.com/nazure001)
+JavaScript · HTML · CSS · Python · PHP · Vercel
 
-## Resources
-Here are some resources I find helpful for learning coding:
-- [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web) - Great for HTML, CSS, and JavaScript reference.
-- [W3Schools](https://www.w3schools.com/) - Beginner-friendly tutorials on various web technologies.
-- [Codecademy](https://www.codecademy.com/) - Interactive coding lessons for beginners.
+## Research profile
 
-## Acknowledgements
-I'd like to express my gratitude to the coding community for providing valuable resources, tutorials, and support to beginners like me. Special thanks to [GitHub](https://github.com/) for hosting this repository and facilitating collaboration among developers worldwide.
-
+ORCID: https://orcid.org/0009-0009-1681-1645
